@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+solver_engine/__pycache__/
+solver_engine/tests/__pycache__/
+
+# Pytest
+.pytest_cache/
+
+# Node.js
+api/node_modules/
+dashboard/node_modules/
+
+# React build output
+dashboard/dist/
+
+# Uploads folder
+api/uploads/
+
+# Environment files
+.env
+.env.local
+
+# Test data and output files
+output.json
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# VS Code
+.vscode/

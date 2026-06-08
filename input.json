@@ -1,0 +1,7 @@
+{
+  "readings": [
+    {"sensor_id": "SENSOR_01", "T": 25.0, "P": 101325, "RH": 0.60, "timestamp": "2024-01-01T10:00:00"},
+    {"sensor_id": "SENSOR_02", "T": 35.0, "P": 101325, "RH": 0.80, "timestamp": "2024-01-01T10:00:00"},
+    {"sensor_id": "SENSOR_03", "T": 15.0, "P": 95000,  "RH": 0.45, "timestamp": "2024-01-01T10:00:00"}
+  ]
+}
